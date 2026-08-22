@@ -48,4 +48,4 @@ There are three volume mappings in the docker compose file which need close atte
 
 ## dl-wx-updater ##
 
-This docker container runs as a daemon that simply updates the on-screen display (OSD) of the Provision-ISR DI-380IPEN-MVF-V3 camera every 10 minutes with updated weather information pulled from the Metservice mobile weather API's.
+This docker container runs as a daemon that simply updates the on-screen display (OSD) of the Provision-ISR DI-380IPEN-MVF-V3 camera every 10 minutes with updated weather information pulled from the Metservice mobile weather API's for temperature and humidity, and port otago for wind speed, gusts and direction.
