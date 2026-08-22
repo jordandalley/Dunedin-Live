@@ -76,7 +76,7 @@ def get_met_obs(metserviceApi, metserviceApiKey, lat, lon, userAgent):
 
     wxString1 = (
         next((v for k, v in observationArray if k == 'temperature'), "?")
-        + chr(186) + "C / " + next((v for k, v in observationArray if k == 'relativeHumidity'), "?") + "% RH"
+        + chr(186) + "C (" + next((v for k, v in observationArray if k == 'relativeHumidity'), "?") + "%)"
     )
 
     return wxString1
@@ -131,7 +131,7 @@ def get_portotago_obs(portotagoApi, userAgent):
     wg = windGustSpeed if windGustSpeed else "?"
 
     #wxString2 = f"W: {wd} {ws}-{wg} kph"
-    wxString2 = f"{wd} {ws}-{wg} kph"
+    wxString2 = f"{ws}-{wg} kph ({wd})"
     return wxString2
 
 def updateOSD(cameraUrl, cameraUsername, cameraPassword, wxString1, wxString2):
