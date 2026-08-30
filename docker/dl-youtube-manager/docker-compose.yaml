@@ -18,7 +18,7 @@ services:
         Higher quality direct stream available here: https://dunedin-live.dalleyfamily.net/
     networks:
       - dunedin-live
-    restart: no
+    restart: unless-stopped
 
 networks:
   dunedin-live:
